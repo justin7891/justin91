@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 1</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        .banner {
+            background-image: url("https://picsum.photos/1200/400?random=11");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .content-box {
+            width: 80%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .hover-image {
+            width: 70%;
+            max-width: 500px;
+            margin-top: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .hover-image:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="page1.html">Page 1</a>
+        <a href="page2.html">Page 2</a>
+        <a href="page3.html">Page 3</a>
+        <a href="page4.html">Page 4</a>
+    </nav>
+
+    <div class="banner">
+        <h1>About This Website</h1>
+        <p>A simple and modern web project</p>
+    </div>
+
+    <div class="content-box">
+        <h2>Introduction</h2>
+        <p>
+            This page gives a short introduction to the website.
+            The design is clean, simple, and easy to use.
+            It also includes a hover image effect to make the page more interesting.
+        </p>
+
+        <img class="hover-image" src="https://picsum.photos/600/350?random=12" alt="Website image">
+    </div>
+
+</body>
+</html>

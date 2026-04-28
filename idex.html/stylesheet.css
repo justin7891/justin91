@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+/* Navigation */
+nav {
+    background-color: black;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Image */
+img {
+    margin-top: 20px;
+}

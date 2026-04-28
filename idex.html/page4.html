@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 4</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        .gallery-title {
+            text-align: center;
+            padding: 40px 20px 20px 20px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            width: 80%;
+            margin: 20px auto 40px auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            opacity: 0.85;
+        }
+
+        .text-box {
+            width: 80%;
+            margin: 0 auto 40px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="page1.html">Page 1</a>
+        <a href="page2.html">Page 2</a>
+        <a href="page3.html">Page 3</a>
+        <a href="page4.html">Page 4</a>
+    </nav>
+
+    <div class="gallery-title">
+        <h1>Image Gallery</h1>
+        <p>This page shows a simple image gallery with hover effects.</p>
+    </div>
+
+    <div class="gallery">
+        <img src="https://picsum.photos/500/300?random=31" alt="Gallery image 1">
+        <img src="https://picsum.photos/500/300?random=32" alt="Gallery image 2">
+        <img src="https://picsum.photos/500/300?random=33" alt="Gallery image 3">
+        <img src="https://picsum.photos/500/300?random=34" alt="Gallery image 4">
+    </div>
+
+    <div class="text-box">
+        <h2>Why Gallery Pages Are Useful</h2>
+        <p>
+            A gallery page can help present ideas, products, places, or memories in a visual way.
+            Hover effects also make the website feel more active and modern.
+        </p>
+    </div>
+
+</body>
+</html>

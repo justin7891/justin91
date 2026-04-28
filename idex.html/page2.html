@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page 2</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+        .header-section {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #f2f2f2;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .card {
+            width: 250px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px 0;
+        }
+
+        .card p {
+            padding: 0 15px 20px 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="page1.html">Page 1</a>
+        <a href="page2.html">Page 2</a>
+        <a href="page3.html">Page 3</a>
+        <a href="page4.html">Page 4</a>
+    </nav>
+
+    <div class="header-section">
+        <h1>Featured Ideas</h1>
+        <p>These cards make the page look more professional.</p>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=21" alt="Card image 1">
+            <h3>Design</h3>
+            <p>Good design makes a website clear, attractive, and easy to explore.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=22" alt="Card image 2">
+            <h3>Layout</h3>
+            <p>A strong layout helps users understand the content quickly and easily.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?random=23" alt="Card image 3">
+            <h3>Style</h3>
+            <p>Simple colors, space, and clean text can improve the whole website.</p>
+        </div>
+    </div>
+
+</body>
+</html>
